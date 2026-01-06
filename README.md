@@ -27,4 +27,4 @@ The model is evaluated using Mean Absolute Error (MAE) to measure prediction acc
 pip install -r requirements.txt
 python student_score_prediction.py
 
-fgf
+fg
